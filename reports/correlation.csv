@@ -1,0 +1,6 @@
+,release_year,runtime,imdb_score,imdb_votes,log_votes
+release_year,1.0,-0.201,-0.103,-0.197,-0.151
+runtime,-0.201,1.0,-0.159,0.139,0.242
+imdb_score,-0.103,-0.159,1.0,0.19,0.223
+imdb_votes,-0.197,0.139,0.19,1.0,0.492
+log_votes,-0.151,0.242,0.223,0.492,1.0

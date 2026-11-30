@@ -1,0 +1,5 @@
+модель,R2,MAE,RMSE
+Baseline (середнє),-0.003,0.889,1.146
+Linear Regression,0.184,0.79,1.034
+Random Forest,0.179,0.783,1.037
+Gradient Boosting,0.239,0.76,0.998
